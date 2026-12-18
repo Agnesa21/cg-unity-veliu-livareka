@@ -107,8 +107,8 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
+  m_RenderPostProcessing: 1
+  m_Antialiasing: 2
   m_AntialiasingQuality: 2
   m_StopNaN: 0
   m_Dithering: 0
@@ -398,6 +398,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1752289090324679221}
     m_Modifications:
+    - target: {fileID: 537348189291432120, guid: e593ba3e37052cf47be5bf3574319734, type: 3}
+      propertyPath: m_Antialiasing
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 537348189291432120, guid: e593ba3e37052cf47be5bf3574319734, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 742239084260326414, guid: e593ba3e37052cf47be5bf3574319734, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -613,6 +621,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7203035162632253783, guid: 492641b482bb0e2438bbffe6b7c52126, type: 3}
+      propertyPath: m_Antialiasing
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7203035162632253783, guid: 492641b482bb0e2438bbffe6b7c52126, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7778287837257902666, guid: 492641b482bb0e2438bbffe6b7c52126, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -773,7 +789,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5672510073569643624, guid: 79d32279812027745a055e508208caf5, type: 3}
       propertyPath: m_fontSize
-      value: 34.2
+      value: 36
       objectReference: {fileID: 0}
     - target: {fileID: 5672510073569643624, guid: 79d32279812027745a055e508208caf5, type: 3}
       propertyPath: m_fontSizeMax

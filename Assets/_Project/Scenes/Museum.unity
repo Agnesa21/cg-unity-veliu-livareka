@@ -1020,6 +1020,159 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1001 &628239855
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -12
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9238795
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.38268346
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      propertyPath: m_Name
+      value: PedestalVase
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3935405175537820606, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628239861}
+    - targetCorrespondingSourceObject: {fileID: 3935405175537820606, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628239860}
+    - targetCorrespondingSourceObject: {fileID: 6885688075069352798, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628239859}
+    - targetCorrespondingSourceObject: {fileID: 6885688075069352798, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 628239858}
+  m_SourcePrefab: {fileID: 100100000, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+--- !u!1 &628239856 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6885688075069352798, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+  m_PrefabInstance: {fileID: 628239855}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &628239857 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3935405175537820606, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+  m_PrefabInstance: {fileID: 628239855}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &628239858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628239856}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 888122693ed34b845990718f4a14f918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExhibitInfo
+  title: Golden Vase (Blender model)
+  description: 'Our own model made in Blender: UV-unwrapped with Smart UV Project,
+    PBR materials (metallic gold vase, rough stone pedestal), exported as FBX.'
+--- !u!64 &628239859
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628239856}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8246494051924840529, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
+--- !u!114 &628239860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628239857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 888122693ed34b845990718f4a14f918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExhibitInfo
+  title: Golden Vase (Blender model)
+  description: 'Our own model made in Blender: UV-unwrapped with Smart UV Project,
+    PBR materials (metallic gold vase, rough stone pedestal), exported as FBX.'
+--- !u!64 &628239861
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 628239857}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2954808662792032550, guid: 60d9ffaa76360ff49a1ec2bae1800564, type: 3}
 --- !u!1 &653151357
 GameObject:
   m_ObjectHideFlags: 0
@@ -8333,3 +8486,4 @@ SceneRoots:
   - {fileID: 51691837}
   - {fileID: 47357618}
   - {fileID: 1748408}
+  - {fileID: 628239855}

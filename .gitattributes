@@ -9,3 +9,6 @@
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.psd filter=lfs diff=lfs merge=lfs -text
+
+# The WebGL build for GitHub Pages must be stored as real files, not LFS pointers
+docs/** !filter !diff !merge

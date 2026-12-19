@@ -1,7 +1,7 @@
 # 3D Virtual Museum
 
 **▶ Play in the browser: https://agnesa21.github.io/cg-unity-veliu-livareka/**
-🎬 Demo video: _VIDEO LINK (YouTube unlisted / Google Drive)_ · 📦 Release v1.0 (Windows build): https://github.com/Agnesa21/cg-unity-veliu-livareka/releases/tag/v1.0
+🎬 Demo video: https://www.youtube.com/watch?v=n908h_f2HD8 · 📦 Release v1.0 (Windows build): https://github.com/Agnesa21/cg-unity-veliu-livareka/releases/tag/v1.0
 
 **Team:** Agnesa Veliu (1008382) · Arta Livareka (1007910)
 **Course:** Computer Graphics – Department of Computer Engineering – Asst. Amra Abazi – Winter semester 2026/27

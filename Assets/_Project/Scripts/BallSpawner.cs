@@ -12,6 +12,7 @@ public class BallSpawner : MonoBehaviour
     [SerializeField] private Material ballMaterial;        // optional: material for the balls
 
     private float timer;
+    private static Material defaultBallMaterial;   // URP material for builds (the built-in default is not included)
 
     private void Update()
     {
@@ -30,7 +31,13 @@ public class BallSpawner : MonoBehaviour
         ball.name = "PhysicsBall";
         ball.transform.position = transform.position;
         ball.transform.localScale = Vector3.one * ballSize;
-        if (ballMaterial != null) ball.GetComponent<Renderer>().material = ballMaterial;
+        if (ballMaterial == null)
+        {
+            if (defaultBallMaterial == null)
+                defaultBallMaterial = new Material(Shader.Find("Universal Render Pipeline/Lit"));
+            ballMaterial = defaultBallMaterial;
+        }
+        ball.GetComponent<Renderer>().material = ballMaterial;
 
         // Rigidbody = the object is simulated by the physics engine (gravity, collisions)
         Rigidbody body = ball.AddComponent<Rigidbody>();

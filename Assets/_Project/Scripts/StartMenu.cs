@@ -69,7 +69,7 @@ public class StartMenu : MonoBehaviour
     }
 
     // ---------------- menu actions ----------------
-    void OpenMenu()
+    public void OpenMenu()
     {
         isOpen = true;
         menuRoot.SetActive(true);
@@ -84,7 +84,7 @@ public class StartMenu : MonoBehaviour
         lockCursorFrames = 0;
     }
 
-    void CloseMenu()
+    public void CloseMenu()
     {
         isOpen = false;
         hasStarted = true;

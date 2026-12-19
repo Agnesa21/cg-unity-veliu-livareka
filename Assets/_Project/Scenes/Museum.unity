@@ -6933,6 +6933,56 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1070897971
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1070897973}
+  - component: {fileID: 1070897972}
+  m_Layer: 0
+  m_Name: MuseumAudio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1070897972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1070897971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4aa9a93671e1a0844b71eeb8c49e2116, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumAudio
+  music: {fileID: 8300000, guid: e20533a9a27e9c54a881025bd40ff91b, type: 3}
+  click: {fileID: 8300000, guid: e5379177554e20e4ab1f2f9d54916721, type: 3}
+  door: {fileID: 8300000, guid: 8b58fef2a0f69b843964d1823bf754f6, type: 3}
+  bounce: {fileID: 8300000, guid: 8d467ff2188f5f84293fb1c0fb32326d, type: 3}
+  musicVolume: 0.35
+  effectsVolume: 0.8
+--- !u!4 &1070897973
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1070897971}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1093089199
 GameObject:
   m_ObjectHideFlags: 0
@@ -9077,6 +9127,7 @@ GameObject:
   - component: {fileID: 2130979369}
   - component: {fileID: 2130979368}
   - component: {fileID: 2130979370}
+  - component: {fileID: 2130979371}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -9139,6 +9190,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2130979371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2130979367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 446305da68e1c434fb0d6c2ed8696a91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorSound
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -9167,3 +9230,4 @@ SceneRoots:
   - {fileID: 1565884134}
   - {fileID: 673111697}
   - {fileID: 2105225312}
+  - {fileID: 1070897973}

@@ -203,6 +203,7 @@ public class StartMenu : MonoBehaviour
         c.pressedColor = new Color(0.08f, 0.3f, 0.55f, 1f);
         c.selectedColor = c.normalColor;
         b.colors = c;
+        b.onClick.AddListener(MuseumAudio.PlayClick);   // click sound
         b.onClick.AddListener(onClick);
         return Label(go.transform, text, 40, Vector2.zero, rt.sizeDelta, FontStyles.Bold);
     }
